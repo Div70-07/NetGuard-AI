@@ -5,3 +5,7 @@ dataset/
 __pycache__/
 .ipynb_checkpoints/
 models/*.joblib
+*.joblib
+*.pkl
+node_modules/
+.env
