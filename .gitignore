@@ -1,0 +1,7 @@
+dataset/
+*.csv
+*.parquet
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+models/*.joblib
