@@ -9,3 +9,11 @@ models/*.joblib
 *.pkl
 node_modules/
 .env
+.env.*
+venv/
+env/
+*.pyc
+data/raw/
+data/processed/
+*.log
+
