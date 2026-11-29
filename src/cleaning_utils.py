@@ -128,10 +128,10 @@ def resolve_project_root(start_path: Optional[Path] = None) -> Path:
     """Resolve the NetGuard-AI root directory from cwd or a notebook path."""
     current = (start_path or Path.cwd()).resolve()
     for candidate in [current, *current.parents]:
-        if (candidate / "data" / "raw").exists():
+        if (candidate / "dataset" / "raw").exists() or (candidate / "data" / "raw").exists():
             return candidate
     raise FileNotFoundError(
-        f"Could not locate project root containing 'data/raw' starting from {current}"
+        f"Could not locate project root containing 'dataset/raw' starting from {current}"
     )
 
 

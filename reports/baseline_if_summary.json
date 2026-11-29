@@ -1,0 +1,21 @@
+{
+  "binary_precision": 0.8212,
+  "binary_recall": 0.4603,
+  "binary_f1": 0.59,
+  "cm_TN": 410763,
+  "cm_FP": 8534,
+  "cm_FN": 45968,
+  "cm_TP": 39208,
+  "top_10_features": [
+    "Packet Length Std",
+    "Packet Length Variance",
+    "Avg Bwd Segment Size",
+    "Bwd Packet Length Std",
+    "Average Packet Size",
+    "Packet Length Mean",
+    "Bwd Packet Length Max",
+    "Destination Port",
+    "Max Packet Length",
+    "Subflow Bwd Bytes"
+  ]
+}
